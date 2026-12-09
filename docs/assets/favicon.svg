@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70.91 70.91">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f5e600;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 4px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <circle class="cls-1" cx="35.45" cy="35.45" r="35.45"/>
+    <g>
+      <g id="_Radial_Repeat_" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="cls-2" x1="35.45" y1="55.1" x2="35.45" y2="35.45"/>
+      </g>
+      <g id="_Radial_Repeat_-2" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="cls-2" x1="21.56" y1="49.35" x2="35.45" y2="35.45"/>
+      </g>
+      <g id="_Radial_Repeat_-3" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="cls-2" x1="15.8" y1="35.45" x2="35.45" y2="35.45"/>
+      </g>
+      <g id="_Radial_Repeat_-4" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="cls-2" x1="21.56" y1="21.56" x2="35.45" y2="35.45"/>
+      </g>
+      <g id="_Radial_Repeat_-5" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="cls-2" x1="35.45" y1="15.8" x2="35.45" y2="35.45"/>
+      </g>
+      <g id="_Radial_Repeat_-6" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="cls-2" x1="49.35" y1="21.56" x2="35.45" y2="35.45"/>
+      </g>
+      <g id="_Radial_Repeat_-7" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="cls-2" x1="55.1" y1="35.45" x2="35.45" y2="35.45"/>
+      </g>
+      <g id="_Radial_Repeat_-8" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="cls-2" x1="49.35" y1="49.35" x2="35.45" y2="35.45"/>
+      </g>
+    </g>
+  </g>
+</svg>

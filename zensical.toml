@@ -1,0 +1,20 @@
+[project]
+site_name = "Портфолио технического писателя"
+site_description = "Примеры работ Нины Уклеиной"
+site_url = "https://avec-citron.github.io/portfolio/"
+
+nav = [
+    { "Главная" = "index.md" },
+    { "Примеры работ" = [
+        "supabase-quickstart.md",
+        "superbase-create-table.md",
+    ] },
+]
+
+extra_css = ["stylesheets/extra.css"]
+
+[project.theme]
+language = "ru"
+features = ["navigation.sections"]
+favicon = "assets/favicon.svg"
+logo = "assets/logo.svg"

@@ -1,0 +1,59 @@
+article ol {
+    list-style: none;
+    counter-reset: item;
+    padding-left: 1.5em;
+}
+
+article ol > li {
+    display: block;
+}
+
+article ol > li::before {
+    counter-increment: item;
+}
+
+article ol > li::before {
+    content: counter(item) ". ";
+}
+
+article ol ol > li::before {
+    content: counters(item, ".") " ";
+}
+
+article ol > li > p:first-child {
+    display: inline;
+}
+
+article ul > li {
+    list-style-type: disc !important;
+}
+
+article ul ul > li {
+    list-style-type: circle !important;
+}
+
+article ul ul ul > li {
+    list-style-type: square !important;
+}
+
+article ol li > p:not(:first-child) {
+    margin-left: 1.5em;
+}
+
+article img[src*="dashboard-icons/"] {
+    width: 16px !important;
+    height: 16px !important;
+
+}
+
+article ol li > div.highlight {
+    display: block;
+    margin-left: 1.5em !important;
+    width: calc(100% - 1.5em) !important;
+    max-width: calc(100% - 1.5em) !important;
+    box-sizing: border-box;
+}
+
+article li table {
+    transform: translateX(1.5em);
+}
