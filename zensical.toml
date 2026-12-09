@@ -7,7 +7,7 @@ nav = [
     { "Главная" = "index.md" },
     { "Примеры работ" = [
         "supabase-quickstart.md",
-        "superbase-create-table.md",
+        "supabase-create-table.md",
     ] },
 ]
 
